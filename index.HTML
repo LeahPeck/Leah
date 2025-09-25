@@ -1,0 +1,108 @@
+/ (root)
+  index.html
+  css/
+    styles.css
+  images/
+    avatar.png        ← your custom illustrated avatar (girl with ponytail, jersey, cleats, lacrosse stick)
+    action1.jpg
+    action2.jpg
+    …
+    action6.jpg
+  videos/
+    goal1.mp4
+    goal2.mp4
+  _config.yml         (optional, for Jekyll or GitHub Pages settings)
+  README.md
+/* color palette: light blue, light pink, light yellow */
+:root {
+  --light-blue: #cceeff;
+  --light-pink: #ffd6e0;
+  --light-yellow: #fff9cc;
+  --dark-text: #333333;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: var(--dark-text);
+  background: var(--light-yellow);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  background: var(--light-blue);
+  padding: 1rem;
+}
+
+.avatar-container {
+  width: 120px;
+  height: 120px;
+  margin-right: 1rem;
+}
+
+.avatar-container .avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 2px solid var(--light-pink);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0.2rem 0 0;
+  font-size: 1.2rem;
+}
+
+main {
+  padding: 1rem;
+}
+
+.videos-section {
+  background: var(--light-pink);
+  padding: 1rem;
+  text-align: center;
+}
+
+.videos-section .video-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.videos-section video {
+  max-width: 45%;
+  border: 3px solid var(--light-blue);
+  border-radius: 8px;
+}
+
+.gallery-section {
+  margin-top: 2rem;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 200px;
+  height: auto;
+  border: 2px solid var(--light-blue);
+  border-radius: 8px;
+}
+
+footer {
+  background: var(--light-blue);
+  padding: 0.5rem;
+  text-align: center;
+  margin-top: 2rem;
+}
